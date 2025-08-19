@@ -1,0 +1,5 @@
+include ':csblock-core'
+include ':csblock-brvah'
+include ':csblock-sample'
+
+rootProject.name = "CSBlock"
