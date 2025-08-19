@@ -150,7 +150,7 @@ subscribeMessage("user_action") { message ->
 
 ### 📚 详细文档
 
-完整的技术文档请参考：[CSBlock_Framework_Documentation.md](CSBlock_Framework_Documentation.md)
+完整的技术文档请参考：[User.md](User.md)
 
 ### 🧪 示例项目
 
